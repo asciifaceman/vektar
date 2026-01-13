@@ -32,13 +32,11 @@ impl Image {
     }
 
     pub fn size(&self) -> na::Vector2<i32> {
-        let image_size = na::Vector2::new(self.width, self.height);
-        return image_size;
+        na::Vector2::new(self.width, self.height)
     }
 
     pub fn safe_size(&self) -> na::Vector2<i32> {
-        let image_size = na::Vector2::new(self.width-1, self.height-1);
-        return image_size;
+        na::Vector2::new(self.width-1, self.height-1)
     }
 
     /// write the ppm file header which includes the image size between the format and max color value
