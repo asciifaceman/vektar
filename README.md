@@ -1,0 +1,3 @@
+# Vektar
+Someone who doesn't know rust playing around with
+writing a ray tracer from almost scratch in rust...
